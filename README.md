@@ -21,11 +21,8 @@ Clean, plain-Python supervised learning study on `heart.csv` (918 patients, 12 c
 
 ## Reproducibility
 
-Open and **Run All** cells top-to-bottom in Jupyter / VS Code in order (`notebooks/knn.ipynb` → `notebooks/mlp.ipynb` → `notebooks/evaluation.ipynb`), or execute via CLI if `nbconvert` is installed:
-
-```bash
-jupyter nbconvert --to notebook --execute --inplace notebooks/knn.ipynb notebooks/mlp.ipynb notebooks/evaluation.ipynb
-```
+To reproduce the final held-out evaluation (`test_df` scores, confusion matrices, feature weights, error analysis, and `SEED = 123` check), open `notebooks/evaluation.ipynb` in Jupyter / VS Code and click **Run All**.  
+To also re-run the 5-fold CV sweeps, plots, and ablations from scratch, run `notebooks/knn.ipynb` and `notebooks/mlp.ipynb` the same way.
 
 * **Primary Seed:** `SEED = 42` (used for 80/20 split, 5-fold CV, weight initialization, and Perceptron shuffling)
 * **Robustness Check Seed:** `SEED = 123` (evaluates locked configurations end-to-end without retuning)
